@@ -10,4 +10,7 @@ Mockups and Storybook Sequences:
 Project Part 2:  [StressOverflow_figma_v1.pdf](https://github.com/CMPUT301F23T02/StressOverflow/files/13047919/CMPUT.301.pdf)
 
 Project Part 3: [StressOverflow_figma_v2.zip](https://github.com/CMPUT301F23T02/StressOverflow/files/13318693/StressOverflow_figma.zip)
-[StressOverflowUML_HalfwayCheckPoint.drawio.pdf](https://github.com/CMPUT301F23T02/StressOverflow/files/13323614/StressOverflowUML_HalfwayCheckPoint.drawio.pdf)
+
+
+UML Halfway Checkpoint:
+![StressOverflowUML drawio](https://github.com/CMPUT301F23T02/StressOverflow/assets/84107901/0cdd5e8c-f14e-440a-a488-7268512b9348)
