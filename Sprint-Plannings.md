@@ -1,4 +1,4 @@
-#October 17, 2023.
+# October 17, 2023.
 Preparation plans:
 Sunny - User stories, assigning story points to a few parts of them. Small parts of the user diagram mockup.
 Crystal - Reviewing story points and assigning risk factors to each user story.
