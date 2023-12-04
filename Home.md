@@ -6,7 +6,7 @@ Mockups and Storybook Sequences:  [CMPUT301_Part4_Version.zip](https://github.co
 
 CRC Cards:
 
-UML:
+UML Diagram:
 
 Team Log:
 
