@@ -1,6 +1,5 @@
-# Final Submission
-
-![fire_laptop](https://github.com/CMPUT301F23T02/StressOverflow/assets/58370908/18b0a1dd-ab15-45b7-8508-f6def2f38acb)
+# Final Submission 
+![fire_laptop](https://github.com/CMPUT301F23T02/StressOverflow/assets/58370908/8050736f-bb23-4da0-ab76-942f74f31339)
 
 ## Project Part 4:
 
