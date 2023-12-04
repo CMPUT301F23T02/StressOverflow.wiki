@@ -5,8 +5,6 @@
 
 Mockups and Storybook Sequences
 
-[CMPUT301_Part4_Version.zip](https://github.com/CMPUT301F23T02/StressOverflow/files/13545442/CMPUT301_Part4_Version.zip)
-
 [CMPUT301_Part4_Version (2).zip](https://github.com/CMPUT301F23T02/StressOverflow/files/13552287/CMPUT301_Part4_Version.2.zip)
 
 UML Diagram:
