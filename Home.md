@@ -31,3 +31,7 @@ Project Part 3: [StressOverflow_figma_v2.zip](https://github.com/CMPUT301F23T02/
 
 UML Halfway Checkpoint:
 ![StressOverflowUML drawio](https://github.com/CMPUT301F23T02/StressOverflow/assets/84107901/0cdd5e8c-f14e-440a-a488-7268512b9348)
+
+CRC for Final checkpoint:
+![CRC301-HALFWAY (2)](https://github.com/CMPUT301F23T02/StressOverflow/assets/143980420/169fb5ab-c89d-4fc4-9bc1-9cb650dba02d)
+
