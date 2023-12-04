@@ -4,7 +4,8 @@
 
 Mockups and Storybook Sequences:  [CMPUT301_Part4_Version.zip](https://github.com/CMPUT301F23T02/StressOverflow/files/13545442/CMPUT301_Part4_Version.zip)
 
-CRC Cards:
+CRC Cards: 
+![CRC301-FINAL](https://github.com/CMPUT301F23T02/StressOverflow/assets/143980420/7ad05fc9-f318-45bf-8a32-f4460e1f9a7d)
 
 UML Diagram:
 
@@ -31,7 +32,3 @@ Project Part 3: [StressOverflow_figma_v2.zip](https://github.com/CMPUT301F23T02/
 
 UML Halfway Checkpoint:
 ![StressOverflowUML drawio](https://github.com/CMPUT301F23T02/StressOverflow/assets/84107901/0cdd5e8c-f14e-440a-a488-7268512b9348)
-
-CRC for Final checkpoint:
-![CRC301-HALFWAY (2)](https://github.com/CMPUT301F23T02/StressOverflow/assets/143980420/169fb5ab-c89d-4fc4-9bc1-9cb650dba02d)
-
