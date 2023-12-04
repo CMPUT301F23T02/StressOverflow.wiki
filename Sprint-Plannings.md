@@ -65,15 +65,26 @@ Everyone writes tests for their own respective pieces of code and the assigned u
 
 # November 21, 2023.
 Mostly perfectly maintenance from now on
+
 Sagi - fixing a few authentication error edge cases
+
 Sunny - a few tests + UI touchups
+
 Ying - sorting testing and optimization
+
 Caite - image testing and optimization
+
 Crystal - tag testing + implementation of cascading tag deletion
+
 
 # November 28, 2023.
 Sunny - UML and implementation of [US 05.01.01: Identify number from camera image](https://github.com/CMPUT301F23T02/StressOverflow/issues/6)
-Caite - Implementation of [US 05.02.01: Specify description from serial number](https://github.com/CMPUT301F23T02/StressOverflow/issues/7)
+
+Caite - Tests, implementation of [US 05.02.01: Specify description from serial number](https://github.com/CMPUT301F23T02/StressOverflow/issues/7)
+
 Crystal - tests, fixing edge case issues when mass-adding tags on a filtered view
+
 Sagi - CRC cards, login screen touchups, tests
+
 Ying - lots of tests and integration tests
+
