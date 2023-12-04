@@ -10,10 +10,6 @@ UML Diagram:
 CRC Cards: 
 ![CRC301-FINALPOINT](https://github.com/CMPUT301F23T02/StressOverflow/assets/143980420/4c062ba0-10cf-4585-b618-f20ec5d0096d)
 
-UML Diagram:
-
-
-
 
 ## Older Versions:
 
