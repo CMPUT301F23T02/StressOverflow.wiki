@@ -5,7 +5,8 @@
 Mockups and Storybook Sequences:  [CMPUT301_Part4_Version.zip](https://github.com/CMPUT301F23T02/StressOverflow/files/13545442/CMPUT301_Part4_Version.zip)
 
 CRC Cards: 
-![CRC301-FINAL](https://github.com/CMPUT301F23T02/StressOverflow/assets/143980420/7ad05fc9-f318-45bf-8a32-f4460e1f9a7d)
+![CRC301-FINALPOINT](https://github.com/CMPUT301F23T02/StressOverflow/assets/143980420/4c062ba0-10cf-4585-b618-f20ec5d0096d)
+
 
 UML Diagram:
 
